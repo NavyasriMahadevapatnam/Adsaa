@@ -1,16 +1,20 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        HashMap <Integer,Integer> hm=new HashMap<>(); 
+        int maj=nums[0];
+        int count=1;
         int n=nums.length;
-        for(int i=0;i<n;i++){
-          hm.put(nums[i],hm.getOrDefault(nums[i],0)+1);
-        }
-        int max=0;
-        for(int b:hm.keySet()){
-            if(hm.get(b)>n/2){
-                max=b;
+       for(int i=0;i<n;i++){
+            if(nums[i]==maj){
+                count++;
+            }else{
+                count--;
+                
             }
-        }
-        return max;
+            if(count<=0){
+                maj=nums[i];
+                count=1;
+            }
+       } 
+       return maj;
     }
-}   
+}
