@@ -3,7 +3,7 @@ class Solution {
         int maj=nums[0];
         int count=1;
         int n=nums.length;
-       for(int i=0;i<n;i++){
+       for(int i=1;i<n;i++){
             if(nums[i]==maj){
                 count++;
             }else{
