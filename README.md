@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0205-isomorphic-strings) |
 | [0645-set-mismatch](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0771-jewels-and-stones) |
 | [1512-number-of-good-pairs](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/1512-number-of-good-pairs) |
@@ -55,5 +56,6 @@
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0205-isomorphic-strings) |
 | [0771-jewels-and-stones](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
