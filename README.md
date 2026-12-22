@@ -9,6 +9,7 @@
 ## Array
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0645-set-mismatch) |
 | [0766-toeplitz-matrix](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0766-toeplitz-matrix) |
@@ -58,4 +59,8 @@
 | ------- |
 | [0205-isomorphic-strings](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0205-isomorphic-strings) |
 | [0771-jewels-and-stones](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0771-jewels-and-stones) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/NavyasriMahadevapatnam/Adsaa/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
